@@ -1,0 +1,30 @@
+
+# =====================================================
+# ECOGUARD - SISTEMA INTEGRADO DE MONITORAMENTO AMBIENTAL
+# Arquivo: pyproject.toml
+# Objetivo: Configurar o pacote Python
+# =====================================================
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecoguard"
+version = "1.0.0"
+description = "Sistema integrado de monitoramento e prevencao ambiental"
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "mysql-connector-python",
+    "python-dotenv"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

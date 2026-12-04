@@ -1,0 +1,29 @@
+
+# Arquivos com senhas e configuracoes privadas
+.env
+
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+
+# Arquivos temporarios do Python
+__pycache__/
+*.py[cod]
+
+# Cache dos testes
+.pytest_cache/
+
+# Arquivos de configuracao de editores
+.idea/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos de log
+*.log
+
+# Arquivos de backup
+*.bak
+*.tmp

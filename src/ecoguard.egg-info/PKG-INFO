@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: ecoguard
+Version: 1.0.0
+Summary: Sistema integrado de monitoramento e prevencao ambiental
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: mysql-connector-python
+Requires-Dist: python-dotenv
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
